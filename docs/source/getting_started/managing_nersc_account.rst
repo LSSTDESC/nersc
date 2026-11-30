@@ -57,10 +57,10 @@ https://docs.nersc.gov/iris/iris-for-users/
 
 Iris provides access to a number of utilities such as:
 
-- `Data Dashboard <https://iris.nersc.gov>`_, which allows you to check on
+- `Data Dashboard <https://iris.nersc.gov/utils/datadash>`_, which allows you to check on
   your disk use across the various NERSC file systems
-- `Queue status <https://my.nersc.gov/queues.php>`_
-- `Center status <https://www.nersc.gov/live-status/motd/>`_
+- `Queue status <https://iris.nersc.gov/utils/queueWaitTimes>`_
+- `Center status <https://www.nersc.gov/users/status>`_
 
 .. _desc-read-permissions:
 
@@ -96,7 +96,7 @@ All NERSC users in the LSST DESC repo have access to the shared LSST DESC
 at ``/global/cfs/cdirs/lsst/``. Please be mindful that we do not have an
 infinite allocation of disk space, or of inodes (the number of files, etc.).
 You can keep track of usage of the project allocation in the
-`Data Dashboard <https://iris.nersc.gov>`_ (NERSC login required).
+`Data Dashboard <https://iris.nersc.gov/utils/datadash>`_ (NERSC login required).
 
 Users also have an allocated scratch quota, accessible with ``$SCRATCH``. The
 quota is currently 20 TB / 10 million inodes, and files unused for longer than
@@ -112,35 +112,6 @@ system. It is **VERY** important to avoid sending large numbers of small
 performance and will take forever for you to back up your files. Please use
 `htar <https://docs.nersc.gov/filesystems/archive/#htar-creating-archive-files-in-hpss>`_
 to back up small files!
-
-More details about all `Storage Assets at NERSC <https://docs.nersc.gov/filesystems/>`_.
-
-Simplified NERSC file systems (fastest and smallest at the top, largest and
-slowest at the bottom):
-
-.. list-table::
-   :header-rows: 1
-   :widths: 20 25 55
-
-   * - Tier
-     - Size
-     - Description
-   * - Scratch
-     - 36 PB SSD
-     - Perlmutter Scratch: Lustre, 6 TB/s, temporary (purged)
-   * - Community
-     - 114 PB HDD
-     - Spectrum Scale (GPFS), 150 GB/s, permanent
-   * - HPSS
-     - 315 PB tape
-     - HPSS Archive: long term
-   * - Global Common
-     - 20 TB SSD
-     - Global Common Software: Spectrum Scale, permanent; faster
-       compiling / source code
-   * - Global Home
-     - --
-     - Home directories
 
 See https://docs.nersc.gov/filesystems/ for details.
 
@@ -172,7 +143,7 @@ during the month of December:
 
 .. code-block:: bash
 
-   sacct -A m1727 -a -S 12/01/16 -E 12/31/16 -o jobname,user,partition,qos,nnodes,ncpus,elapsed -X --parsable
+   sacct -A m1727 -a -S 12/01/26 -E 12/31/26 -o jobname,user,partition,qos,nnodes,ncpus,elapsed -X --parsable
 
 .. _need-help:
 
