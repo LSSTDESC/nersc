@@ -6,14 +6,7 @@ Getting Started at NERSC
    :caption: Contents:
 
    nersc_account
+   managing_nersc_account
    nersc_data_storage
    nersc_collaboration_accounts
    nersc_references
-
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`search`

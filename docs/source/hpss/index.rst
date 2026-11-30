@@ -11,11 +11,3 @@ retrieve DESC data.
    hpss_intro
    desc_hpss
    td_hpss
-
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`search`

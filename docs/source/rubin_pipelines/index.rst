@@ -9,11 +9,3 @@ Running Rubin Pipelines at NERSC
    Running_pipetasks
    BPS_for_running_at_scale
    Writing_pipetasks_and_pipelines
-
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`search`
